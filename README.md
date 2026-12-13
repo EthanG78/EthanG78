@@ -2,14 +2,23 @@
 
 I'm an engineer working where software, electronics and physical measurement meet. My background runs from application development to embedded systems and thermal measurement instruments. I'm currently pursuing a PhD in Mechanical Engineering developing high-performance computation fluid dynamics software.
 
-### Education
+### Current
+- **Ph.D. in Mechanical Engineering** within the [Numerical Turbulence and Combustion Group](https://mxyao.github.io/) @ UNB.
+- **Technical Product Manager** @ C-Therm Technologies
 
+<details>
+<summary><h3>Education</h3></summary>
+
+- **Ph.D. in Mechanical Engineering**, University of New Brunswick (2027 - present)
 - **M.Sc. in Electrical and Computer Engineering**, University of New Brunswick (2024 – 2025)
   Thesis: *Digitization of the 3ω Method for Thin Films*, in collaboration with C-Therm Technologies through Mitacs Accelerate
 - **B.Sc. in Software Engineering**, University of New Brunswick (2019 – 2024)
   Dean's List, GPA 4.2 / 4.3
 
-### Experience
+</details>
+
+<details>
+<summary><h3>Experience</h3></summary>
 
 - **Technical Product Manager**, C-Therm Technologies (2025 – present)
   Product development for thermal conductivity instruments; voting member of the ASTM E37 subcommittee
@@ -20,22 +29,19 @@ I'm an engineer working where software, electronics and physical measurement mee
 - **Software Developer Co-ops**, ArGen Software and Mach85 Inc. (2020 – 2023)
   Blazor and Azure web apps, computer vision with OpenCV, camera acquisition software in C++/Qt
 
-### Publications
+</details>
+
+<details>
+<summary><h3>Publications</h3></summary>
 
 - *A Digitized Thermal Conductivity Measurement System for 3-Omega Sensors*, IEEE Xplore, 2026
 - *Digitization of the 3ω-Method for Thin Films*, Univeresity of New Brunswick, 2025
 
-### Interests
+</details>
 
-- Embedded systems and hardware/software integration
-- Scientific instrumentation and thermal metrology
-- Systems programming in C, C++ and C#
-- Open-source software
 
-### Connect
+### Tech Stack
+[![My Stack](https://skillicons.dev/icons?i=nix,neovim)](https://skillicons.dev)
 
-[Personal Site](https://ethang.ca)
-
-[LinkedIn](https://linkedin.com/in/ethan-garnier-581206157)
-
-[Email](mailto:ethan.ae.garnier@pm.me)
+### Skills
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,cs,python,typescript,go,latex,qt,opencv)](https://skillicons.dev)
