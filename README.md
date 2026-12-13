@@ -1,5 +1,8 @@
 ## Hi, I'm Ethan
 
+<img align="right" width="250" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGFsMHRrYzVyd2hsbDY1cGc0ZTl2aWRjYmtud3ZyNHVta2Jhb2MzMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hFULwWljzepfEksfak/giphy.gif" alt="CFD GIF" />
+
+
 I'm an engineer working where software, electronics and physical measurement meet. My background runs from application development to embedded systems and thermal measurement instruments. I'm currently pursuing a PhD in Mechanical Engineering developing high-performance computation fluid dynamics software.
 
 ### Current
